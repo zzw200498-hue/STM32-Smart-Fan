@@ -18,9 +18,6 @@ Objects/
 *.map
 *.lnp
 
-# EDA 工具缓存（立创 EDA 导出中间产物）
-.easyeda/
-
 # IDE
 *.ini
 *.lst
